@@ -714,7 +714,7 @@ async function callAPI(payload, retries = 3) {
     }
 
     function siapkanAbsen(tipe) {
-      if(!isInRadius) return alert("Anda di luar radius 150 meter dari sekolah!");
+      if(!isInRadius) return alert("Anda di luar radius 35 meter dari sekolah!");
 
       if(tipe === 'Pulang' && !statusSudahMasuk) {
         return alert("Anda belum melakukan absen MASUK hari ini!");
